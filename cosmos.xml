@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.cosmosportugal.com/en-gb/properties/aljezur</id>
     <title>Cosmos</title>
-    <updated>2026-11-30T17:17:38.411Z</updated>
+    <updated>2026-12-01T07:51:14.493Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://www.cosmosportugal.com/DevGear/Favicon/android-icon-192x192.png</icon>
+    <entry>
+        <title type="html"><![CDATA[Countryside Property for Renovation Near Praia da Barradinha, Rogil 530 000 €]]></title>
+        <id>https://www.cosmosportugal.com/en-gb/property/countryside-property-for-renovation-near-praia-da-barradinha-rogil/21562394</id>
+        <link href="https://www.cosmosportugal.com/en-gb/property/countryside-property-for-renovation-near-praia-da-barradinha-rogil/21562394"/>
+        <updated>2026-12-01T07:49:35.801Z</updated>
+        <content type="html"><![CDATA[ Countryside Property for Renovation Near Praia da Barradinha, Rogil Set in the Vicentina Natural Park, this countryside property combines a peaceful location with easy coastal access. Located between the town of Rogil and the ocean, it offers 6,440 m² of flat land wi... Ref. M-0209 3                                                                                                                                                                                                                                                                                                                                                                        1                                                                                                                                                                                                                                                                                                                                                                         1                                                                                                                                                                                                                                                                                                                                                                                                                                92.3 m² 530 000 €]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Countryside Villa with Pool near Amoreira Beach Price upon request]]></title>
         <id>https://www.cosmosportugal.com/en-gb/property/countryside-villa-with-pool-near-amoreira-beach/21563464</id>
@@ -85,12 +92,5 @@ This fully... Ref. M-0115 3                                                     
         <content type="html"><![CDATA[ Traditional House Plus Ruin with Exceptional Potential in the Historic Centre of Aljezur Discover a unique opportunity to create your dream home or invest in a renovation project in the heart of Aljezur's historic centre.
 
 Located in the old part of the village, this property enjoys a ... Ref. M-0257 2                                                                                                                                                                                                                                                                                                                                                                        1                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        66 m² 250 000 €]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Exclusive Countryside Retreat with Complete Privacy in Alfambras 1 200 000 €]]></title>
-        <id>https://www.cosmosportugal.com/en-gb/property/exclusive-countryside-retreat-with-complete-privacy-in-alfambras/26849490</id>
-        <link href="https://www.cosmosportugal.com/en-gb/property/exclusive-countryside-retreat-with-complete-privacy-in-alfambras/26849490"/>
-        <updated>2026-10-23T20:33:32.199Z</updated>
-        <content type="html"><![CDATA[ Exclusive Countryside Retreat with Complete Privacy in Alfambras This beautiful and exclusive countryside property offers a rare level of privacy, nestled within its own secluded valley just a short distance from Aljezur town and the stunning south coast. Renovate... Ref. M-0303 5                                                                                                                                                                                                                                                                                                                                                                        3                                                                                                                                                                                                                                                                                                                                                                                                                                 Outdoor                                                                                                                                                                                                                                                                                                                                                                        217 m² 1 200 000 €]]></content>
     </entry>
 </feed>
