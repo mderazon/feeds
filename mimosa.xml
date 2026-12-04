@@ -2,9 +2,9 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.mimosaproperties.com/en-gb/properties-mimosaproperties?loc=Aljezur&amp;dst=8&amp;mun=104&amp;bus=1</id>
     <title>Mimosa</title>
-    <updated>2026-12-03T19:00:04.195Z</updated>
+    <updated>2026-12-04T14:06:04.932Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
-    <icon>https://www.mimosaproperties.com/__publication-assets/379299b42c7283ecbefb3997beb5ab58/DevGear/Favicon/android-icon-192x192.png</icon>
+    <icon>https://www.mimosaproperties.com/__publication-assets/ff4fa476062644247393c83944d8fba5/DevGear/Favicon/android-icon-192x192.png</icon>
     <entry>
         <title type="html"><![CDATA[Urban Plot of 890 m² in Vale da Telha, Aljezur 110 000 €]]></title>
         <id>https://www.mimosaproperties.com/en-gb/property-mimosaproperties/urban-plot-of-890-m-in-vale-da-telha-aljezur/26251843</id>
@@ -83,10 +83,10 @@
         <content type="html"><![CDATA[ New 1+1 bedroom flat 500m from Carrapateira beach We present this charming 1+1 bedroom flat, set in a contemporary residential building in the final stages of construction, located in the picturesque... 384 000 €]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[New 2 Bedroom Apartment 5 Minutes from the Beach, Aljezur 384 000 €]]></title>
-        <id>https://www.mimosaproperties.com/en-gb/property-mimosaproperties/new-2-bedroom-apartment-5-minutes-from-the-beach-aljezur/25770633</id>
-        <link href="https://www.mimosaproperties.com/en-gb/property-mimosaproperties/new-2-bedroom-apartment-5-minutes-from-the-beach-aljezur/25770633"/>
-        <updated>2026-11-05T22:44:07.232Z</updated>
-        <content type="html"><![CDATA[ New 2 Bedroom Apartment 5 Minutes from the Beach, Aljezur Discover this elegant 2 bedroom flat, integrated in a modern residential development in the final stages of construction, located in the charming Ald... 384 000 €]]></content>
+        <title type="html"><![CDATA[New 2+1 Bedroom Duplex Villa with Sea View in Carrapateira 520 000 €]]></title>
+        <id>https://www.mimosaproperties.com/en-gb/property-mimosaproperties/new-2-1-bedroom-duplex-villa-with-sea-view-in-carrapateira/25770632</id>
+        <link href="https://www.mimosaproperties.com/en-gb/property-mimosaproperties/new-2-1-bedroom-duplex-villa-with-sea-view-in-carrapateira/25770632"/>
+        <updated>2026-12-04T14:02:15.030Z</updated>
+        <content type="html"><![CDATA[ New 2+1 Bedroom Duplex Villa with Sea View in Carrapateira We present this charming 2+1 bedroom villa, set in a contemporary residential building in the final stages of construction, located in the picturesqu... 520 000 €]]></content>
     </entry>
 </feed>
