@@ -2,9 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://marcela.pt/properties-to-buy/?county=Aljezur&amp;orderby=recent</id>
     <title>Marcela Properties</title>
-    <updated>2026-12-04T14:06:04.953Z</updated>
+    <updated>2026-12-05T00:02:57.838Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://marcela.pt/wp-content/smush-webp/2025/04/cropped-favicon-32x32.png.webp</icon>
+    <entry>
+        <title type="html"><![CDATA[16,750 m² OF RURAL LAND NEAR BORDEIRA BEACH €60,000]]></title>
+        <id>https://marcela.pt/properties-to-buy/16750-m2-of-rural-land-near-bordeira-beach-26088/</id>
+        <link href="https://marcela.pt/properties-to-buy/16750-m2-of-rural-land-near-bordeira-beach-26088/"/>
+        <updated>2026-12-04T23:59:34.361Z</updated>
+        <content type="html"><![CDATA[ 16,750 m² OF RURAL LAND NEAR BORDEIRA BEACH €60,000 16750m2]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[WELL-LOCATED RURAL LAND NEAR THE ESTRADA DA BORDEIRA €17,000]]></title>
+        <id>https://marcela.pt/properties-to-buy/well-located-rural-land-near-the-estrada-da-bordeira-26087/</id>
+        <link href="https://marcela.pt/properties-to-buy/well-located-rural-land-near-the-estrada-da-bordeira-26087/"/>
+        <updated>2026-12-04T23:59:34.382Z</updated>
+        <content type="html"><![CDATA[ WELL-LOCATED RURAL LAND NEAR THE ESTRADA DA BORDEIRA €17,000 1500m2]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[RURAL LAND IN THE ALJEZUR FLOODPLAIN 6,226 m² €25,000]]></title>
+        <id>https://marcela.pt/properties-to-buy/rural-land-in-the-aljezur-floodplain-6226-m2-26086/</id>
+        <link href="https://marcela.pt/properties-to-buy/rural-land-in-the-aljezur-floodplain-6226-m2-26086/"/>
+        <updated>2026-12-04T23:59:34.384Z</updated>
+        <content type="html"><![CDATA[ RURAL LAND IN THE ALJEZUR FLOODPLAIN 6,226 m² €25,000 6226m2]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[3-BEDROOM SEMI-DETACHED HOUSE WITH GARDEN IN THE CENTRE OF ROGIL, ALJEZUR €420,000]]></title>
         <id>https://marcela.pt/properties-to-buy/3-bedroom-semi-detached-house-with-garden-in-the-centre-of-rogil-aljezur-26085/</id>
@@ -53,26 +74,5 @@
         <link href="https://marcela.pt/properties-to-buy/urban-plot-for-the-construction-in-igreja-nova-aljezur-26007/"/>
         <updated>2026-11-16T13:52:04.561Z</updated>
         <content type="html"><![CDATA[ URBAN PLOT FOR THE CONSTRUCTION IN IGREJA NOVA, ALJEZUR €140,000 254m2]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A CHARMING TERRACED HOUSE IN THE CENTRE OF ALJEZUR €300,000]]></title>
-        <id>https://marcela.pt/properties-to-buy/a-charming-terraced-house-in-the-centre-of-aljezur-26000/</id>
-        <link href="https://marcela.pt/properties-to-buy/a-charming-terraced-house-in-the-centre-of-aljezur-26000/"/>
-        <updated>2026-11-16T13:52:04.562Z</updated>
-        <content type="html"><![CDATA[ A CHARMING TERRACED HOUSE IN THE CENTRE OF ALJEZUR €300,000 2]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[RURAL LAND WITH 10 HECTARE IN ALJEZUR €129,000]]></title>
-        <id>https://marcela.pt/properties-to-buy/rural-land-with-10-hectare-in-aljezur-25990/</id>
-        <link href="https://marcela.pt/properties-to-buy/rural-land-with-10-hectare-in-aljezur-25990/"/>
-        <updated>2026-11-16T13:52:04.563Z</updated>
-        <content type="html"><![CDATA[ RURAL LAND WITH 10 HECTARE IN ALJEZUR €129,000 100000m2]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[CHARMING 3-BEDROOM BUNGALOW IN CENTRAL LOCATION OF CARRAPATEIRA - ALJEZUR €495,000]]></title>
-        <id>https://marcela.pt/properties-to-buy/charming-3-bedroom-bungalow-in-central-location-of-carrapateira-aljezur-24967/</id>
-        <link href="https://marcela.pt/properties-to-buy/charming-3-bedroom-bungalow-in-central-location-of-carrapateira-aljezur-24967/"/>
-        <updated>2026-11-16T13:52:04.564Z</updated>
-        <content type="html"><![CDATA[ CHARMING 3-BEDROOM BUNGALOW IN CENTRAL LOCATION OF CARRAPATEIRA - ALJEZUR €495,000 3]]></content>
     </entry>
 </feed>
