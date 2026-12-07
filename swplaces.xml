@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://sw-places.com/properties?location=%7B%22country%22:2,%22region%22:40,%22district%22:149,%22county%22:35863%7D</id>
     <title>SW-Places</title>
-    <updated>2026-12-06T23:32:33.466Z</updated>
+    <updated>2026-12-07T17:24:24.849Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://sw-places.com/assets/manifest-icons/128x128.png</icon>
+    <entry>
+        <title type="html"><![CDATA[Apartamento T2 Espartal € 347 000]]></title>
+        <id>https://sw-places.com/property/apartamento-t2-espartal/204298</id>
+        <link href="https://sw-places.com/property/apartamento-t2-espartal/204298"/>
+        <updated>2026-12-07T17:22:27.242Z</updated>
+        <content type="html"><![CDATA[  2121 € 347 000]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Excelente Oportunidade de Investimento no Coração de Odeceixe € 175 000]]></title>
         <id>https://sw-places.com/property/excelente-oportunidade-de-investimento-no-coracao-de-odeceixe/203294</id>
@@ -53,12 +60,5 @@
         <link href="https://sw-places.com/property/espaco-comercial-na-rua-25-de-abril-centro-de-aljezur/188258"/>
         <updated>2026-08-25T17:53:33.380Z</updated>
         <content type="html"><![CDATA[  1 € 365 000]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[T3 Duplex com Terraços no Coração de Aljezur € 385 000]]></title>
-        <id>https://sw-places.com/property/t3-duplex-com-terracos-no-coracao-de-aljezur/188256</id>
-        <link href="https://sw-places.com/property/t3-duplex-com-terracos-no-coracao-de-aljezur/188256"/>
-        <updated>2026-08-25T17:53:33.382Z</updated>
-        <content type="html"><![CDATA[  3121 € 385 000]]></content>
     </entry>
 </feed>

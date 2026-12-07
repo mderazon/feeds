@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://mderazon.github.io/feeds/all.xml</id>
     <title>Combined feed</title>
-    <updated>2026-12-06T23:32:33.335Z</updated>
+    <updated>2026-12-07T17:24:24.927Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <entry>
         <title type="html"><![CDATA[16,750 m² OF RURAL LAND NEAR BORDEIRA BEACH €60,000 (Marcela Properties)]]></title>
@@ -516,6 +516,13 @@
         <content type="html"><![CDATA[ SUPERB, NEW, TWO BEDROOM APARTMENTS ESPARTAL, ALJEZUR POA]]></content>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Apartamento T2 Espartal € 347 000 (SW-Places)]]></title>
+        <id>https://sw-places.com/property/apartamento-t2-espartal/204298</id>
+        <link href="https://sw-places.com/property/apartamento-t2-espartal/204298"/>
+        <updated>2026-12-07T17:22:27.242Z</updated>
+        <content type="html"><![CDATA[  2121 € 347 000]]></content>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Excelente Oportunidade de Investimento no Coração de Odeceixe € 175 000 (SW-Places)]]></title>
         <id>https://sw-places.com/property/excelente-oportunidade-de-investimento-no-coracao-de-odeceixe/203294</id>
         <link href="https://sw-places.com/property/excelente-oportunidade-de-investimento-no-coracao-de-odeceixe/203294"/>
@@ -565,17 +572,10 @@
         <content type="html"><![CDATA[  1 € 365 000]]></content>
     </entry>
     <entry>
-        <title type="html"><![CDATA[T3 Duplex com Terraços no Coração de Aljezur € 385 000 (SW-Places)]]></title>
-        <id>https://sw-places.com/property/t3-duplex-com-terracos-no-coracao-de-aljezur/188256</id>
-        <link href="https://sw-places.com/property/t3-duplex-com-terracos-no-coracao-de-aljezur/188256"/>
-        <updated>2026-08-25T17:53:33.382Z</updated>
-        <content type="html"><![CDATA[  3121 € 385 000]]></content>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Bordeira - Aljezur - Villa - T4 - Faro - For sale - M195 1 200 000 € (Mikasa)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:30:46.354Z</updated>
+        <updated>2026-12-07T17:22:31.052Z</updated>
         <content type="html"><![CDATA[ Bordeira - Aljezur - Villa - T4 - Faro - For sale - M195 1 200 000 € 4
                                 
                                 
@@ -594,7 +594,7 @@
         <title type="html"><![CDATA[Aljezur - Aljezur - Villa - T2 - Faro - For sale - M193 465 000 € (Mikasa)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:30:46.355Z</updated>
+        <updated>2026-12-07T17:22:31.052Z</updated>
         <content type="html"><![CDATA[ Aljezur - Aljezur - Villa - T2 - Faro - For sale - M193 465 000 € 2
                                 
                                 
@@ -613,7 +613,7 @@
         <title type="html"><![CDATA[Aljezur - Aljezur - Villa - T2 +1 - Faro - For sale - M190 650 000 € (Mikasa)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:30:46.356Z</updated>
+        <updated>2026-12-07T17:22:31.053Z</updated>
         <content type="html"><![CDATA[ Aljezur - Aljezur - Villa - T2 +1 - Faro - For sale - M190 650 000 € 2
                                 
                                 
@@ -632,7 +632,7 @@
         <title type="html"><![CDATA[Aljezur - Aljezur - Villa - T3 - Faro - For sale - M191 799 000 € (Mikasa)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:30:46.357Z</updated>
+        <updated>2026-12-07T17:22:31.054Z</updated>
         <content type="html"><![CDATA[ Aljezur - Aljezur - Villa - T3 - Faro - For sale - M191 799 000 € 3
                                 
                                 
@@ -651,7 +651,7 @@
         <title type="html"><![CDATA[Aljezur - Aljezur - Villa - T5 - Faro - For sale - M183 865 000 € (Mikasa)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:30:46.357Z</updated>
+        <updated>2026-12-07T17:22:31.055Z</updated>
         <content type="html"><![CDATA[ Aljezur - Aljezur - Villa - T5 - Faro - For sale - M183 865 000 € 5
                                 
                                 
@@ -670,7 +670,7 @@
         <title type="html"><![CDATA[Aljezur - Aljezur - Villa - T3 - Faro - For sale - M184 699 000 € (Mikasa)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:30:46.358Z</updated>
+        <updated>2026-12-07T17:22:31.056Z</updated>
         <content type="html"><![CDATA[ Aljezur - Aljezur - Villa - T3 - Faro - For sale - M184 699 000 € 3
                                 
                                 
@@ -689,7 +689,7 @@
         <title type="html"><![CDATA[Aljezur - Aljezur - Villa - T4 - Faro - For sale - M176 1 195 000 € (Mikasa)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:30:46.358Z</updated>
+        <updated>2026-12-07T17:22:31.056Z</updated>
         <content type="html"><![CDATA[ Aljezur - Aljezur - Villa - T4 - Faro - For sale - M176 1 195 000 € 4
                                 
                                 
@@ -708,7 +708,7 @@
         <title type="html"><![CDATA[Odeceixe - Aljezur - Villa - T4 - Faro - For sale - M173 POA (Mikasa)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:30:46.359Z</updated>
+        <updated>2026-12-07T17:22:31.057Z</updated>
         <content type="html"><![CDATA[ Odeceixe - Aljezur - Villa - T4 - Faro - For sale - M173 POA 4
                                 
                                 
@@ -727,7 +727,7 @@
         <title type="html"><![CDATA[Aljezur - Aljezur - Villa - T3 - Faro - For sale - M161 POA (Mikasa)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:30:46.360Z</updated>
+        <updated>2026-12-07T17:22:31.058Z</updated>
         <content type="html"><![CDATA[ Aljezur - Aljezur - Villa - T3 - Faro - For sale - M161 POA 3
                                 
                                 
@@ -746,7 +746,7 @@
         <title type="html"><![CDATA[Aljezur - Aljezur - Villa - T3 - Faro - For sale - M158 415 000 € (Mikasa)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:30:46.362Z</updated>
+        <updated>2026-12-07T17:22:31.059Z</updated>
         <content type="html"><![CDATA[ Aljezur - Aljezur - Villa - T3 - Faro - For sale - M158 415 000 € 1
                                 
                                 
@@ -765,7 +765,7 @@
         <title type="html"><![CDATA[Odeceixe - Aljezur - Villa - T3 - Faro - For sale - M144 POA (Mikasa)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:30:46.364Z</updated>
+        <updated>2026-12-07T17:22:31.059Z</updated>
         <content type="html"><![CDATA[ Odeceixe - Aljezur - Villa - T3 - Faro - For sale - M144 POA 3
                                 
                                 
@@ -784,7 +784,7 @@
         <title type="html"><![CDATA[Aljezur - Aljezur - Villa - T4 - Faro - For sale - M141 POA (Mikasa)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:30:46.365Z</updated>
+        <updated>2026-12-07T17:22:31.060Z</updated>
         <content type="html"><![CDATA[ Aljezur - Aljezur - Villa - T4 - Faro - For sale - M141 POA 4
                                 
                                 
@@ -958,343 +958,343 @@ Located in the old part of the village, this property enjoys a ... Ref. M-0257 2
         <title type="html"><![CDATA[Terraced house Aljezur 275.000 € (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.251Z</updated>
+        <updated>2026-12-07T17:22:55.593Z</updated>
         <content type="html"><![CDATA[Terraced house Aljezur 275.000 € WCR-H208 T2 63.91 mts]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.195Z</updated>
+        <updated>2026-12-07T17:22:55.541Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.195Z</updated>
+        <updated>2026-12-07T17:22:55.541Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.195Z</updated>
+        <updated>2026-12-07T17:22:55.541Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.196Z</updated>
+        <updated>2026-12-07T17:22:55.544Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.197Z</updated>
+        <updated>2026-12-07T17:22:55.544Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.197Z</updated>
+        <updated>2026-12-07T17:22:55.544Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.198Z</updated>
+        <updated>2026-12-07T17:22:55.544Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.199Z</updated>
+        <updated>2026-12-07T17:22:55.544Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.200Z</updated>
+        <updated>2026-12-07T17:22:55.545Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.200Z</updated>
+        <updated>2026-12-07T17:22:55.546Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.205Z</updated>
+        <updated>2026-12-07T17:22:55.547Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.205Z</updated>
+        <updated>2026-12-07T17:22:55.547Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.206Z</updated>
+        <updated>2026-12-07T17:22:55.548Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.207Z</updated>
+        <updated>2026-12-07T17:22:55.549Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.208Z</updated>
+        <updated>2026-12-07T17:22:55.550Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.211Z</updated>
+        <updated>2026-12-07T17:22:55.550Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.211Z</updated>
+        <updated>2026-12-07T17:22:55.551Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.211Z</updated>
+        <updated>2026-12-07T17:22:55.552Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.211Z</updated>
+        <updated>2026-12-07T17:22:55.553Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.211Z</updated>
+        <updated>2026-12-07T17:22:55.553Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.212Z</updated>
+        <updated>2026-12-07T17:22:55.554Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.213Z</updated>
+        <updated>2026-12-07T17:22:55.554Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.214Z</updated>
+        <updated>2026-12-07T17:22:55.555Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.214Z</updated>
+        <updated>2026-12-07T17:22:55.556Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.215Z</updated>
+        <updated>2026-12-07T17:22:55.556Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.216Z</updated>
+        <updated>2026-12-07T17:22:55.557Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.216Z</updated>
+        <updated>2026-12-07T17:22:55.558Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.217Z</updated>
+        <updated>2026-12-07T17:22:55.559Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.218Z</updated>
+        <updated>2026-12-07T17:22:55.560Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.218Z</updated>
+        <updated>2026-12-07T17:22:55.560Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.219Z</updated>
+        <updated>2026-12-07T17:22:55.561Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.219Z</updated>
+        <updated>2026-12-07T17:22:55.562Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.220Z</updated>
+        <updated>2026-12-07T17:22:55.563Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.221Z</updated>
+        <updated>2026-12-07T17:22:55.564Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.222Z</updated>
+        <updated>2026-12-07T17:22:55.564Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.223Z</updated>
+        <updated>2026-12-07T17:22:55.565Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.224Z</updated>
+        <updated>2026-12-07T17:22:55.566Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.224Z</updated>
+        <updated>2026-12-07T17:22:55.566Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.225Z</updated>
+        <updated>2026-12-07T17:22:55.567Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.226Z</updated>
+        <updated>2026-12-07T17:22:55.567Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.226Z</updated>
+        <updated>2026-12-07T17:22:55.568Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.227Z</updated>
+        <updated>2026-12-07T17:22:55.569Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.228Z</updated>
+        <updated>2026-12-07T17:22:55.569Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.228Z</updated>
+        <updated>2026-12-07T17:22:55.570Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.229Z</updated>
+        <updated>2026-12-07T17:22:55.571Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.230Z</updated>
+        <updated>2026-12-07T17:22:55.571Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.230Z</updated>
+        <updated>2026-12-07T17:22:55.572Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[  (West Coast Realty Aljezur)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:31:12.231Z</updated>
+        <updated>2026-12-07T17:22:55.573Z</updated>
         <content type="html"><![CDATA[    ]]></content>
     </entry>
     <entry>
@@ -1992,7 +1992,7 @@ Este belo terreno é abastecido pela água do Perímetro de Rega do... Vendido]]
         <title type="html"><![CDATA[Aljezur - Aljezur - Villa - T4 - VA107A 1 195 000 € (Lagos Algarve Real Estate)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:32:20.541Z</updated>
+        <updated>2026-12-07T17:24:09.893Z</updated>
         <content type="html"><![CDATA[ Aljezur - Aljezur - Villa - T4 - VA107A 1 195 000 € 4
                                 
                                 
@@ -2011,7 +2011,7 @@ Este belo terreno é abastecido pela água do Perímetro de Rega do... Vendido]]
         <title type="html"><![CDATA[Azenha - Aljezur - Villa - T6 - VA140 850 000 € (Lagos Algarve Real Estate)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:32:20.541Z</updated>
+        <updated>2026-12-07T17:24:09.894Z</updated>
         <content type="html"><![CDATA[ Azenha - Aljezur - Villa - T6 - VA140 850 000 € 6
                                 
                                 
@@ -2030,7 +2030,7 @@ Este belo terreno é abastecido pela água do Perímetro de Rega do... Vendido]]
         <title type="html"><![CDATA[Espartal - Aljezur - Apartment - T3 - AP082-T3+1 570 000 € (Lagos Algarve Real Estate)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:32:20.542Z</updated>
+        <updated>2026-12-07T17:24:09.894Z</updated>
         <content type="html"><![CDATA[ Espartal - Aljezur - Apartment - T3 - AP082-T3+1 570 000 € 3
                                 
                                 
@@ -2045,7 +2045,7 @@ Este belo terreno é abastecido pela água do Perímetro de Rega do... Vendido]]
         <title type="html"><![CDATA[Espartal - Aljezur - Apartment - T2 - AP082-T2+1 405 000 € (Lagos Algarve Real Estate)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:32:20.543Z</updated>
+        <updated>2026-12-07T17:24:09.895Z</updated>
         <content type="html"><![CDATA[ Espartal - Aljezur - Apartment - T2 - AP082-T2+1 405 000 € 2
                                 
                                 
@@ -2060,7 +2060,7 @@ Este belo terreno é abastecido pela água do Perímetro de Rega do... Vendido]]
         <title type="html"><![CDATA[Espartal - Aljezur - Apartment - T1 - AP082-T1 310 000 € (Lagos Algarve Real Estate)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:32:20.543Z</updated>
+        <updated>2026-12-07T17:24:09.896Z</updated>
         <content type="html"><![CDATA[ Espartal - Aljezur - Apartment - T1 - AP082-T1 310 000 € 1
                                 
                                 
@@ -2075,7 +2075,7 @@ Este belo terreno é abastecido pela água do Perímetro de Rega do... Vendido]]
         <title type="html"><![CDATA[Espartal - Aljezur - Villa - T4 - VA100 950 000 € (Lagos Algarve Real Estate)]]></title>
         <id>https://mderazon.github.io/feeds/all.xml</id>
         <link href="https://mderazon.github.io/feeds/all.xml"/>
-        <updated>2026-12-06T23:32:20.544Z</updated>
+        <updated>2026-12-07T17:24:09.897Z</updated>
         <content type="html"><![CDATA[ Espartal - Aljezur - Villa - T4 - VA100 950 000 € 4
                                 
                                 
@@ -2159,5 +2159,180 @@ Este belo terreno é abastecido pela água do Perímetro de Rega do... Vendido]]
         <link href="https://www.kwportugal.pt/en/Imovel/For-sale/Land/Faro/Aljezur/Aljezur/21986/1210-2974"/>
         <updated>2026-11-11T23:36:21.342Z</updated>
         <content type="html"><![CDATA[ 180.000€]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[House 1 Bedroom Aljezur, Distrito de Faro (CASA SAPO Aljezur)]]></title>
+        <id>https://casa.sapo.pt/en-gb/buy-house-1-bedroom-aljezur-ab02bd14-a133-4537-9f0e-79fe51cdced5.html</id>
+        <link href="https://casa.sapo.pt/en-gb/buy-house-1-bedroom-aljezur-ab02bd14-a133-4537-9f0e-79fe51cdced5.html"/>
+        <updated>2026-12-07T17:24:24.266Z</updated>
+        <content type="html"><![CDATA[ House 1 Bedroom Aljezur, Distrito de Faro Used  ·  40m² 91.500 €]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[House 3 Bedrooms Vale da Telha, Aljezur, Distrito de Faro (CASA SAPO Aljezur)]]></title>
+        <id>https://casa.sapo.pt/en-gb/rent-house-3-bedrooms-aljezur-vale-da-telha-d8717ce7-9357-4222-b187-427083e2e0a2.html</id>
+        <link href="https://casa.sapo.pt/en-gb/rent-house-3-bedrooms-aljezur-vale-da-telha-d8717ce7-9357-4222-b187-427083e2e0a2.html"/>
+        <updated>2026-12-07T17:24:24.266Z</updated>
+        <content type="html"><![CDATA[ House 3 Bedrooms Vale da Telha, Aljezur, Distrito de Faro Used  ·  130m² 1.700 €]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[House 2 Bedrooms Odeceixe, Aljezur, Distrito de Faro (CASA SAPO Aljezur)]]></title>
+        <id>https://casa.sapo.pt/en-gb/rent-house-2-bedrooms-aljezur-odeceixe-63874411-ab65-4d12-bf87-82858bb0714c.html</id>
+        <link href="https://casa.sapo.pt/en-gb/rent-house-2-bedrooms-aljezur-odeceixe-63874411-ab65-4d12-bf87-82858bb0714c.html"/>
+        <updated>2026-12-07T17:24:24.267Z</updated>
+        <content type="html"><![CDATA[ House 2 Bedrooms Odeceixe, Aljezur, Distrito de Faro Used  ·  110m² 900 €]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[House 2 Bedrooms Aljezur, Distrito de Faro (CASA SAPO Aljezur)]]></title>
+        <id>https://casa.sapo.pt/en-gb/buy-house-2-bedrooms-aljezur-c7896759-c04a-4574-8f6d-7598a0272480.html</id>
+        <link href="https://casa.sapo.pt/en-gb/buy-house-2-bedrooms-aljezur-c7896759-c04a-4574-8f6d-7598a0272480.html"/>
+        <updated>2026-12-07T17:24:24.268Z</updated>
+        <content type="html"><![CDATA[ House 2 Bedrooms Aljezur, Distrito de Faro Used  ·  40m² 91.500 €]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[House 3 Bedrooms Aljezur, Distrito de Faro (CASA SAPO Aljezur)]]></title>
+        <id>https://casa.sapo.pt/en-gb/buy-house-3-bedrooms-aljezur-97ee75db-5214-4283-b8fe-40a331e8280b.html</id>
+        <link href="https://casa.sapo.pt/en-gb/buy-house-3-bedrooms-aljezur-97ee75db-5214-4283-b8fe-40a331e8280b.html"/>
+        <updated>2026-12-07T17:24:24.269Z</updated>
+        <content type="html"><![CDATA[ House 3 Bedrooms Aljezur, Distrito de Faro Used  ·  147m² 565.000 €]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[House 4 Bedrooms Triplex Aljezur, Distrito de Faro (CASA SAPO Aljezur)]]></title>
+        <id>https://casa.sapo.pt/en-gb/buy-house-4-bedrooms-aljezur-b97561dd-e955-11ef-9e61-060000000056.html</id>
+        <link href="https://casa.sapo.pt/en-gb/buy-house-4-bedrooms-aljezur-b97561dd-e955-11ef-9e61-060000000056.html"/>
+        <updated>2026-12-07T17:24:24.270Z</updated>
+        <content type="html"><![CDATA[ House 4 Bedrooms Triplex Aljezur, Distrito de Faro New  ·  197m² 950.000 €]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[House 3 Bedrooms Duplex Rogil, Aljezur, Distrito de Faro (CASA SAPO Aljezur)]]></title>
+        <id>https://casa.sapo.pt/en-gb/buy-house-3-bedrooms-aljezur-rogil-e0d3bc51-80d9-11ef-9e0e-060000000057.html</id>
+        <link href="https://casa.sapo.pt/en-gb/buy-house-3-bedrooms-aljezur-rogil-e0d3bc51-80d9-11ef-9e0e-060000000057.html"/>
+        <updated>2026-12-07T17:24:24.271Z</updated>
+        <content type="html"><![CDATA[ House 3 Bedrooms Duplex Rogil, Aljezur, Distrito de Faro Used  ·  92m² 530.000 €]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[House 2 Bedrooms Rogil, Aljezur, Distrito de Faro (CASA SAPO Aljezur)]]></title>
+        <id>https://casa.sapo.pt/en-gb/buy-house-2-bedrooms-aljezur-rogil-8331c289-31a4-11f1-9c13-060000000051.html</id>
+        <link href="https://casa.sapo.pt/en-gb/buy-house-2-bedrooms-aljezur-rogil-8331c289-31a4-11f1-9c13-060000000051.html"/>
+        <updated>2026-12-07T17:24:24.272Z</updated>
+        <content type="html"><![CDATA[ House 2 Bedrooms Rogil, Aljezur, Distrito de Faro Used  ·  160m² 750.000 €]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[House 4 Bedrooms Duplex Vale da Telha, Aljezur, Distrito de Faro (CASA SAPO Aljezur)]]></title>
+        <id>https://casa.sapo.pt/en-gb/buy-house-4-bedrooms-aljezur-vale-da-telha-a73886b6-3ecf-11ef-b7c3-060000000057.html</id>
+        <link href="https://casa.sapo.pt/en-gb/buy-house-4-bedrooms-aljezur-vale-da-telha-a73886b6-3ecf-11ef-b7c3-060000000057.html"/>
+        <updated>2026-12-07T17:24:24.274Z</updated>
+        <content type="html"><![CDATA[ House 4 Bedrooms Duplex Vale da Telha, Aljezur, Distrito de Faro Used  ·  224m² 1.275.000 €]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[House 9 Bedrooms Bordeira, Aljezur, Distrito de Faro (CASA SAPO Aljezur)]]></title>
+        <id>https://casa.sapo.pt/en-gb/buy-house-6-or-more-bedrooms-aljezur-bordeira-0338f13a-f438-11f0-b3d3-060000000057.html</id>
+        <link href="https://casa.sapo.pt/en-gb/buy-house-6-or-more-bedrooms-aljezur-bordeira-0338f13a-f438-11f0-b3d3-060000000057.html"/>
+        <updated>2026-12-07T17:24:24.275Z</updated>
+        <content type="html"><![CDATA[ House 9 Bedrooms Bordeira, Aljezur, Distrito de Faro Used  ·  149m² 2.500.000 €]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[House 2 Bedrooms Aljezur, Distrito de Faro (CASA SAPO Aljezur)]]></title>
+        <id>https://casa.sapo.pt/en-gb/buy-house-2-bedrooms-aljezur-dbfdf176-8b15-11f1-9a8d-060000000057.html</id>
+        <link href="https://casa.sapo.pt/en-gb/buy-house-2-bedrooms-aljezur-dbfdf176-8b15-11f1-9a8d-060000000057.html"/>
+        <updated>2026-12-07T17:24:24.277Z</updated>
+        <content type="html"><![CDATA[ House 2 Bedrooms Aljezur, Distrito de Faro Used  ·  32m² 750.000 €]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[House 4 Bedrooms Aljezur, Distrito de Faro (CASA SAPO Aljezur)]]></title>
+        <id>https://casa.sapo.pt/en-gb/buy-house-4-bedrooms-aljezur-ed7c886a-e914-11ef-9e61-060000000056.html</id>
+        <link href="https://casa.sapo.pt/en-gb/buy-house-4-bedrooms-aljezur-ed7c886a-e914-11ef-9e61-060000000056.html"/>
+        <updated>2026-12-07T17:24:24.278Z</updated>
+        <content type="html"><![CDATA[ House 4 Bedrooms Aljezur, Distrito de Faro Used  ·  197m² 950.000 €]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[House 3 Bedrooms Carrapateira, Bordeira, Aljezur, Distrito de Faro (CASA SAPO Aljezur)]]></title>
+        <id>https://casa.sapo.pt/en-gb/buy-house-3-bedrooms-aljezur-bordeira-carrapateira-65a4a8fa-b43b-11ed-adb9-060000000054.html</id>
+        <link href="https://casa.sapo.pt/en-gb/buy-house-3-bedrooms-aljezur-bordeira-carrapateira-65a4a8fa-b43b-11ed-adb9-060000000054.html"/>
+        <updated>2026-12-07T17:24:24.279Z</updated>
+        <content type="html"><![CDATA[ House 3 Bedrooms Carrapateira, Bordeira, Aljezur, Distrito de Faro Used  ·  137m² 1.300.000 €]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[House 9 Bedrooms Odeceixe, Aljezur, Distrito de Faro (CASA SAPO Aljezur)]]></title>
+        <id>https://casa.sapo.pt/en-gb/buy-house-6-or-more-bedrooms-aljezur-odeceixe-78766955-63ed-11f1-bc59-060000000052.html</id>
+        <link href="https://casa.sapo.pt/en-gb/buy-house-6-or-more-bedrooms-aljezur-odeceixe-78766955-63ed-11f1-bc59-060000000052.html"/>
+        <updated>2026-12-07T17:24:24.280Z</updated>
+        <content type="html"><![CDATA[ House 9 Bedrooms Odeceixe, Aljezur, Distrito de Faro Remodelled  ·  330m² 3.995.000 €]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[House 2 Bedrooms Espartal, Aljezur, Distrito de Faro (CASA SAPO Aljezur)]]></title>
+        <id>https://casa.sapo.pt/en-gb/buy-house-2-bedrooms-aljezur-espartal-9e54d8d2-b5b4-11ec-adb9-060000000054.html</id>
+        <link href="https://casa.sapo.pt/en-gb/buy-house-2-bedrooms-aljezur-espartal-9e54d8d2-b5b4-11ec-adb9-060000000054.html"/>
+        <updated>2026-12-07T17:24:24.281Z</updated>
+        <content type="html"><![CDATA[ House 2 Bedrooms Espartal, Aljezur, Distrito de Faro Under construction  ·  241m² 780.000 €]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[House Odeceixe, Aljezur, Distrito de Faro (CASA SAPO Aljezur)]]></title>
+        <id>https://casa.sapo.pt/en-gb/buy-house-aljezur-odeceixe-c9a6a2c3-b802-11f1-9aaf-060000000054.html</id>
+        <link href="https://casa.sapo.pt/en-gb/buy-house-aljezur-odeceixe-c9a6a2c3-b802-11f1-9aaf-060000000054.html"/>
+        <updated>2026-12-07T17:24:24.282Z</updated>
+        <content type="html"><![CDATA[ House Odeceixe, Aljezur, Distrito de Faro Used 390.000 €]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[House 2 Bedrooms Centro, Aljezur, Distrito de Faro (CASA SAPO Aljezur)]]></title>
+        <id>https://casa.sapo.pt/en-gb/buy-house-2-bedrooms-aljezur-centro-4788c4ac-f091-11f0-8add-060000000054.html</id>
+        <link href="https://casa.sapo.pt/en-gb/buy-house-2-bedrooms-aljezur-centro-4788c4ac-f091-11f0-8add-060000000054.html"/>
+        <updated>2026-12-07T17:24:24.283Z</updated>
+        <content type="html"><![CDATA[ House 2 Bedrooms Centro, Aljezur, Distrito de Faro Used  ·  66m² 490.000 €]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[House 3 Bedrooms Aljezur, Distrito de Faro (CASA SAPO Aljezur)]]></title>
+        <id>https://casa.sapo.pt/en-gb/buy-house-3-bedrooms-aljezur-a66649c2-5c52-11ee-adb9-060000000054.html</id>
+        <link href="https://casa.sapo.pt/en-gb/buy-house-3-bedrooms-aljezur-a66649c2-5c52-11ee-adb9-060000000054.html"/>
+        <updated>2026-12-07T17:24:24.284Z</updated>
+        <content type="html"><![CDATA[ House 3 Bedrooms Aljezur, Distrito de Faro Used  ·  287m² 550.000 €]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[House 4 Bedrooms Igreja Nova, Aljezur, Distrito de Faro (CASA SAPO Aljezur)]]></title>
+        <id>https://casa.sapo.pt/en-gb/buy-house-4-bedrooms-aljezur-igreja-nova-64caf2de-a382-11f0-8add-060000000054.html</id>
+        <link href="https://casa.sapo.pt/en-gb/buy-house-4-bedrooms-aljezur-igreja-nova-64caf2de-a382-11f0-8add-060000000054.html"/>
+        <updated>2026-12-07T17:24:24.285Z</updated>
+        <content type="html"><![CDATA[ House 4 Bedrooms Igreja Nova, Aljezur, Distrito de Faro Used  ·  254m² 500.000 €]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Semi-Detached House 3 Bedrooms Duplex Odeceixe, Aljezur, Distrito de Faro (CASA SAPO Aljezur)]]></title>
+        <id>https://casa.sapo.pt/en-gb/buy-semi-detached-house-3-bedrooms-aljezur-odeceixe-a480fab1-1181-11f1-a463-060000000052.html</id>
+        <link href="https://casa.sapo.pt/en-gb/buy-semi-detached-house-3-bedrooms-aljezur-odeceixe-a480fab1-1181-11f1-a463-060000000052.html"/>
+        <updated>2026-12-07T17:24:24.286Z</updated>
+        <content type="html"><![CDATA[ Semi-Detached House 3 Bedrooms Duplex Odeceixe, Aljezur, Distrito de Faro Used  ·  100m² 380.000 €]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[House 1 Bedroom Centro, Aljezur, Distrito de Faro (CASA SAPO Aljezur)]]></title>
+        <id>https://casa.sapo.pt/en-gb/buy-house-1-bedroom-aljezur-centro-38c696fb-f4bf-11ed-adb9-060000000054.html</id>
+        <link href="https://casa.sapo.pt/en-gb/buy-house-1-bedroom-aljezur-centro-38c696fb-f4bf-11ed-adb9-060000000054.html"/>
+        <updated>2026-12-07T17:24:24.287Z</updated>
+        <content type="html"><![CDATA[ House 1 Bedroom Centro, Aljezur, Distrito de Faro Used  ·  67m² 285.000 €]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[House 4 Bedrooms Aljezur, Distrito de Faro (CASA SAPO Aljezur)]]></title>
+        <id>https://casa.sapo.pt/en-gb/buy-house-4-bedrooms-aljezur-5a226a3e-fa1c-11ee-bf55-060000000056.html</id>
+        <link href="https://casa.sapo.pt/en-gb/buy-house-4-bedrooms-aljezur-5a226a3e-fa1c-11ee-bf55-060000000056.html"/>
+        <updated>2026-12-07T17:24:24.288Z</updated>
+        <content type="html"><![CDATA[ House 4 Bedrooms Aljezur, Distrito de Faro Used  ·  495m² 874.000 €]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[House 3 Bedrooms Vale da Telha, Aljezur, Distrito de Faro (CASA SAPO Aljezur)]]></title>
+        <id>https://casa.sapo.pt/en-gb/buy-house-3-bedrooms-aljezur-vale-da-telha-8da0dab5-6be2-11f1-9aaf-060000000054.html</id>
+        <link href="https://casa.sapo.pt/en-gb/buy-house-3-bedrooms-aljezur-vale-da-telha-8da0dab5-6be2-11f1-9aaf-060000000054.html"/>
+        <updated>2026-12-07T17:24:24.289Z</updated>
+        <content type="html"><![CDATA[ House 3 Bedrooms Vale da Telha, Aljezur, Distrito de Faro Used  ·  325m² 890.000 €]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Single Level Home 4 Bedrooms Odeceixe, Aljezur, Distrito de Faro (CASA SAPO Aljezur)]]></title>
+        <id>https://casa.sapo.pt/en-gb/buy-single-level-home-4-bedrooms-aljezur-odeceixe-0365bc1c-16fc-11f1-a463-060000000052.html</id>
+        <link href="https://casa.sapo.pt/en-gb/buy-single-level-home-4-bedrooms-aljezur-odeceixe-0365bc1c-16fc-11f1-a463-060000000052.html"/>
+        <updated>2026-12-07T17:24:24.290Z</updated>
+        <content type="html"><![CDATA[ Single Level Home 4 Bedrooms Odeceixe, Aljezur, Distrito de Faro For refurbishment  ·  85m² 275.000 €]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[House 3 Bedrooms Rogil, Aljezur, Distrito de Faro (CASA SAPO Aljezur)]]></title>
+        <id>https://casa.sapo.pt/en-gb/buy-house-3-bedrooms-aljezur-rogil-9eb233c1-5a89-11f1-9aaf-060000000054.html</id>
+        <link href="https://casa.sapo.pt/en-gb/buy-house-3-bedrooms-aljezur-rogil-9eb233c1-5a89-11f1-9aaf-060000000054.html"/>
+        <updated>2026-12-07T17:24:24.291Z</updated>
+        <content type="html"><![CDATA[ House 3 Bedrooms Rogil, Aljezur, Distrito de Faro Used  ·  125m² 385.000 €]]></content>
     </entry>
 </feed>
