@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://sw-places.com/properties?location=%7B%22country%22:2,%22region%22:40,%22district%22:149,%22county%22:35863%7D</id>
     <title>SW-Places</title>
-    <updated>2026-12-21T13:25:13.840Z</updated>
+    <updated>2026-12-21T23:49:14.007Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://sw-places.com/assets/manifest-icons/128x128.png</icon>
+    <entry>
+        <title type="html"><![CDATA[Pequena quinta com moradia T2 pronta a habitar e vista panorâmica, em Aljezur € 330 000]]></title>
+        <id>https://sw-places.com/property/pequena-quinta-com-moradia-t2-pronta-a-habitar-e-vista-panoramica-em-aljezur/204359</id>
+        <link href="https://sw-places.com/property/pequena-quinta-com-moradia-t2-pronta-a-habitar-e-vista-panoramica-em-aljezur/204359"/>
+        <updated>2026-12-21T23:44:11.691Z</updated>
+        <content type="html"><![CDATA[  2112 € 330 000]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Apartamento T2 Espartal € 347 000]]></title>
         <id>https://sw-places.com/property/apartamento-t2-espartal/204298</id>
@@ -81,12 +88,5 @@
         <link href="https://sw-places.com/property/dois-predios-pelo-preco-de-um/187862"/>
         <updated>2026-12-17T21:24:32.945Z</updated>
         <content type="html"><![CDATA[   € 70 000]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Quintinha perto do mar- Valor Negociável ! € 895 000]]></title>
-        <id>https://sw-places.com/property/quintinha-perto-do-mar-valor-negociavel/184501</id>
-        <link href="https://sw-places.com/property/quintinha-perto-do-mar-valor-negociavel/184501"/>
-        <updated>2026-12-17T21:24:32.946Z</updated>
-        <content type="html"><![CDATA[  3312 € 895 000]]></content>
     </entry>
 </feed>
