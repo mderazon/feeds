@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://sw-places.com/properties?location=%7B%22country%22:2,%22region%22:40,%22district%22:149,%22county%22:35863%7D</id>
     <title>SW-Places</title>
-    <updated>2026-12-23T12:38:58.138Z</updated>
+    <updated>2026-12-23T22:13:18.037Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://sw-places.com/assets/manifest-icons/128x128.png</icon>
     <entry>
@@ -10,7 +10,7 @@
         <id>https://sw-places.com/property/quinta-t2-pronta-a-habitar-e-vista-panoramica/204359</id>
         <link href="https://sw-places.com/property/quinta-t2-pronta-a-habitar-e-vista-panoramica/204359"/>
         <updated>2026-12-22T12:53:31.826Z</updated>
-        <content type="html"><![CDATA[  1122 € 330 000]]></content>
+        <content type="html"><![CDATA[  1212 € 330 000]]></content>
     </entry>
     <entry>
         <title type="html"><![CDATA[Apartamento T2 Espartal € 347 000]]></title>
