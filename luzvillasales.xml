@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://www.luzvillasales.com/en/list?city=720&amp;order=2&amp;max=12</id>
     <title>Luz Villa Sales</title>
-    <updated>2026-12-24T12:47:25.658Z</updated>
+    <updated>2026-12-24T22:11:25.012Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <icon>https://www.luzvillasales.com/favicon_7b29e47e-a923-4e2f-ba20-41a148033103.png?s=admin.casafaricrm.com&amp;u=2337&amp;width=144&amp;height=144</icon>
     <entry>
@@ -32,5 +32,12 @@
         <link href="https://www.luzvillasales.com/en/property-detail/ruin-aljezur-beach-proximity-mountain-views-garden-for-sale-countryside/887066"/>
         <updated>2026-08-26T05:59:40.250Z</updated>
         <content type="html"><![CDATA[ Ruin   - Aljezur, Aljezur, for sale 359 000 €]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ruin   - West Coast, Aljezur, for sale 260 000 €]]></title>
+        <id>https://www.luzvillasales.com/en/property-detail/ruin-for-sale-carrapateira-aljezur-property-costa-vicentina-west-coast-algarve-renovation-project-urban-ruin-bordeira/926474</id>
+        <link href="https://www.luzvillasales.com/en/property-detail/ruin-for-sale-carrapateira-aljezur-property-costa-vicentina-west-coast-algarve-renovation-project-urban-ruin-bordeira/926474"/>
+        <updated>2026-12-24T22:10:32.157Z</updated>
+        <content type="html"><![CDATA[ Ruin   - West Coast, Aljezur, for sale 260 000 €]]></content>
     </entry>
 </feed>
